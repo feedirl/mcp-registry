@@ -1,0 +1,42 @@
+{
+  "tools": [
+    {
+      "name": "discover_events",
+      "description": "Search live events by city and/or interests, with optional date range, category and budget filters. Returns event titles, dates, venues, prices and ticket links.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "city": {
+            "type": "string",
+            "description": "City or metro to search, e.g. New York, Chicago, Miami."
+          },
+          "date": {
+            "type": "string",
+            "description": "Start date in YYYY-MM-DD format."
+          },
+          "end_date": {
+            "type": "string",
+            "description": "End date in YYYY-MM-DD format."
+          },
+          "interests": {
+            "type": "string",
+            "description": "Comma-separated topics, e.g. live music, comedy, tacos."
+          },
+          "category": {
+            "type": "string",
+            "description": "Comma-separated event categories."
+          },
+          "budget": {
+            "type": "number",
+            "description": "Maximum price in USD."
+          },
+          "limit": {
+            "type": "integer",
+            "description": "Maximum number of events to return (default 20, max 50)."
+          }
+        },
+        "required": []
+      }
+    }
+  ]
+}
